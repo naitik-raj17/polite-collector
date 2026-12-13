@@ -247,6 +247,7 @@ textarea{font:14px/1.5 ui-monospace,Menlo,monospace;width:100%;background:var(--
 .golive:disabled{opacity:1;cursor:not-allowed}
 .links{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
 .links a{display:flex;flex-direction:column;gap:4px;border:2px solid var(--mustard);padding:16px 18px;text-decoration:none;color:var(--cream);min-height:44px}
+.demo-video{display:block;width:100%;height:auto;background:var(--green-2);border:2px solid var(--mustard);margin:8px 0 10px}
 .links a:hover{background:var(--mustard);color:var(--ink)}
 .links a:hover span{color:var(--ink)}
 .links b{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:24px;line-height:1;color:inherit}
@@ -262,7 +263,7 @@ textarea{font:14px/1.5 ui-monospace,Menlo,monospace;width:100%;background:var(--
 </div></div>
 
 <nav class="scroll band" style="padding-block:4px" aria-label="Sections">
-  <a href="#demo">Demo chat</a><a href="#try">Try it live</a><a href="#links">Links</a><a href="#shops">Shops</a><a href="#guard">Try the guard</a><a href="#own-ledger">Your ledger</a><a href="#onboard">Onboarding</a><a href="#questions">Six questions</a><a href="#how">How it works</a><a href="#evals">Evals</a><a href="#ledger">Ledger</a><a href="#run">Run it</a><a href="#limits">Limits</a>
+  <a href="#demo">Demo chat</a><a href="#video">Video</a><a href="#try">Try it live</a><a href="#links">Links</a><a href="#shops">Shops</a><a href="#guard">Try the guard</a><a href="#own-ledger">Your ledger</a><a href="#onboard">Onboarding</a><a href="#questions">Six questions</a><a href="#how">How it works</a><a href="#evals">Evals</a><a href="#ledger">Ledger</a><a href="#run">Run it</a><a href="#limits">Limits</a>
 </nav>
 
 <header class="band" id="demo"><div class="wrap hero">
@@ -292,6 +293,17 @@ textarea{font:14px/1.5 ui-monospace,Menlo,monospace;width:100%;background:var(--
   </div>
 </div></header>
 
+<section class="band zone" id="video"><div class="wrap">
+  <h2>Watch the demo (2:26)</h2>
+  <p class="lede">The offline app, Gurpreet's Telegram and this page: Arora's weekly plan, Malhotra refused, Gupta's dispute blocked, a "bhej diya" claim, a prompt injection reported, and the evals.</p>
+  <video class="demo-video" controls preload="metadata" playsinline width="1920" height="1080" poster="demo-poster.jpg">
+    <source src="demo.mp4" type="video/mp4">
+    <track kind="captions" src="demo.vtt" srclang="en" label="English" default>
+    <a href="demo.mp4">Download the demo video (MP4)</a>
+  </video>
+  <p class="small mute"><a href="demo.mp4" download>Download the video (MP4, 14 MB)</a> · Captions included.</p>
+</div></section>
+
 <section class="band zone" id="try"><div class="wrap trylive">
   <div>
     <h2>Try it live on Telegram</h2>
@@ -306,6 +318,7 @@ textarea{font:14px/1.5 ui-monospace,Menlo,monospace;width:100%;background:var(--
   <h2>Everything in one place</h2>
   <div class="links">
     <a href="https://polite-collector.vercel.app/eve/v1/health"><b>Live agent on Vercel</b><span>polite-collector.vercel.app · health check returns ok when it's up. The agent runs here; Gurpreet uses it through Telegram.</span></a>
+    <a href="#video"><b>Demo video</b><span>2:26, with captions, plays on this page</span></a>
     <a href="https://github.com/naitik-raj17/polite-collector"><b>Source code</b><span>github.com/naitik-raj17/polite-collector</span></a>
     <a href="https://github.com/naitik-raj17/polite-collector/raw/main/submission/PoliteCollector_Report.pdf"><b>Report (PDF)</b><span>The full write-up, 8 pages</span></a>
     <a href="https://github.com/naitik-raj17/polite-collector/raw/main/submission/PoliteCollector_Pitch.pdf"><b>Pitch deck (PDF)</b><span>The slides, 11 pages</span></a>

@@ -4,7 +4,7 @@
 
 Gurpreet Distributors (FMCG, Ludhiana) has money stuck with kirana shops. Gurpreet hates chasing, and his salesman Bittu won't push. The Polite Collector runs in Gurpreet's Telegram, tells him who to focus on, drafts polite reminders, and sends nothing to a retailer until he taps **Approve**.
 
-**Try it live:** [t.me/polite_collector_bot](https://t.me/polite_collector_bot?start=judge) (your own demo ledger, WhatsApp off) · **Project page:** [naitik-raj17.github.io/polite-collector](https://naitik-raj17.github.io/polite-collector/) · **Demo video:** _link coming_
+**Try it live:** [t.me/polite_collector_bot](https://t.me/polite_collector_bot?start=judge) (your own demo ledger, WhatsApp off) · **Project page:** [naitik-raj17.github.io/polite-collector](https://naitik-raj17.github.io/polite-collector/) · **Demo video:** [watch on the project page](https://naitik-raj17.github.io/polite-collector/#video)
 
 ## 1. What it does
 
